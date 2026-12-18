@@ -33,31 +33,36 @@
 
 </div>
 
+
 ## 🚀 Featured Project
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arnabpramanik03/ThermoForge-Distribution/main/logo.png" width="110"/>
+<img src="./logo.png" alt="ThermoForge Logo" width="120"/>
 
 ### ThermoForge — Engineering Analysis Studio
 
-An integrated Windows desktop application for engineering calculations, thermal analysis, material property comparison, CFD data post-processing and scientific reporting.
+*Integrating Engineering, Computation, and Innovation.*
+
+An integrated Windows desktop application for engineering calculations, thermal analysis, material property comparison, CFD data post-processing, scientific visualization, and automated technical reporting.
 
 ![Version](https://img.shields.io/badge/Version-1.0.0%20RC2-00B4D8?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Release%20Candidate-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-Proprietary-555555?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Offline-2EA44F?style=flat-square)
 
-[Explore ThermoForge](https://github.com/arnabpramanik03/ThermoForge-Distribution)
+**Founder & Lead Developer:** Arnab Pramanik
+
+**Research & Development Contributor:** Alipsa Basu
+
+[![Repository](https://img.shields.io/badge/ThermoForge-Private%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/arnabpramanik03/ThermoForge)
+
+*Currently under active development and release validation.*
+
+**Public distribution is pending.**
 
 </div>
-
-## 🔬 Research Interests
-
-- Computational Fluid Dynamics (CFD)
-- Heat Transfer and Thermal Management
-- Electronic Cooling Systems
-- Engineering Design and Simulation
-- Scientific Computing and Visualization
 
 
 ## 🌐 Connect With Me
